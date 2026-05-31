@@ -1,0 +1,67 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="40" x2="1080" y2="860" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1020"/>
+      <stop offset="1" stop-color="#040816"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="180" y1="180" x2="980" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="250" y1="220" x2="860" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(330 250) rotate(90) scale(220 260)">
+      <stop stop-color="#6366F1" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(860 600) rotate(90) scale(240 300)">
+      <stop stop-color="#8B5CF6" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" rx="36" fill="url(#bg)"/>
+  <rect x="30" y="30" width="1140" height="840" rx="28" stroke="#334155" stroke-opacity="0.65"/>
+
+  <ellipse cx="330" cy="250" rx="280" ry="220" fill="url(#glowA)"/>
+  <ellipse cx="860" cy="600" rx="320" ry="240" fill="url(#glowB)"/>
+
+  <path d="M128 700C340 570 520 720 700 620C860 535 970 380 1088 260" stroke="url(#neon)" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M126 734C338 604 530 754 716 652C882 563 992 415 1082 305" stroke="url(#cyan)" stroke-opacity="0.75" stroke-width="2.5" stroke-linecap="round"/>
+
+  <rect x="152" y="168" width="430" height="286" rx="20" fill="#0F172A" fill-opacity="0.9" stroke="#475569"/>
+  <rect x="176" y="196" width="382" height="16" rx="8" fill="#1E293B"/>
+  <rect x="176" y="228" width="298" height="10" rx="5" fill="#334155"/>
+  <rect x="176" y="248" width="260" height="10" rx="5" fill="#334155"/>
+  <rect x="176" y="286" width="122" height="96" rx="12" fill="#111827" stroke="#334155"/>
+  <rect x="312" y="286" width="246" height="96" rx="12" fill="#111827" stroke="#334155"/>
+  <circle cx="228" cy="334" r="28" fill="url(#cyan)" fill-opacity="0.9"/>
+  <rect x="344" y="320" width="156" height="12" rx="6" fill="#6366F1"/>
+  <rect x="344" y="344" width="124" height="10" rx="5" fill="#475569"/>
+
+  <rect x="642" y="250" width="402" height="426" rx="24" fill="#0B1224" stroke="#334155"/>
+  <rect x="668" y="278" width="350" height="120" rx="16" fill="url(#neon)" fill-opacity="0.25" stroke="#6366F1"/>
+  <rect x="688" y="308" width="142" height="12" rx="6" fill="#C7D2FE"/>
+  <rect x="688" y="332" width="206" height="10" rx="5" fill="#94A3B8"/>
+  <rect x="688" y="356" width="164" height="10" rx="5" fill="#94A3B8"/>
+  <rect x="668" y="420" width="166" height="232" rx="16" fill="#0F172A" stroke="#334155"/>
+  <rect x="852" y="420" width="166" height="232" rx="16" fill="#0F172A" stroke="#334155"/>
+  <circle cx="751" cy="488" r="34" fill="#06B6D4"/>
+  <path d="M733 488L746 501L770 475" stroke="#0A0A0A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="935" cy="488" r="34" fill="#8B5CF6"/>
+  <path d="M917 488L930 501L954 475" stroke="#F8FAFC" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g filter="url(#soft)">
+    <circle cx="208" cy="150" r="4" fill="#22D3EE"/>
+    <circle cx="398" cy="110" r="3" fill="#8B5CF6"/>
+    <circle cx="748" cy="146" r="4" fill="#6366F1"/>
+    <circle cx="1040" cy="190" r="3" fill="#22D3EE"/>
+    <circle cx="966" cy="742" r="4" fill="#8B5CF6"/>
+    <circle cx="250" cy="780" r="3" fill="#22D3EE"/>
+  </g>
+</svg>
