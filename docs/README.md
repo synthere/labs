@@ -6,7 +6,7 @@ This directory contains the primary project documentation for SynthereLabs.
 
 | Document | Purpose |
 | --- | --- |
-| [../README.md](../README.md) | Repository overview, setup, runtime model, and quick start |
+| [../README.md](../README.md) | Repository overview, Local SQLite quick start, production setup, and runtime model |
 | [usage.md](usage.md) | Product usage guide for founders, operators, and agent integrators |
 | [vision.md](vision.md) | Product vision and near-term direction |
 
@@ -31,8 +31,8 @@ This directory contains the primary project documentation for SynthereLabs.
 | --- | --- |
 | [ops/metrics-snapshot-rollout.md](ops/metrics-snapshot-rollout.md) | Metrics snapshot rollout and validation checklist |
 
-## Internal Notes
+## Roadmap
 
 | Document | Purpose |
 | --- | --- |
-| [internal/roadmap-notes.md](internal/roadmap-notes.md) | Cross-cutting backlog, delivery priorities, and long-term ecosystem ideas |
+| [roadmap.md](roadmap.md) | Public backlog, delivery priorities, and long-term ecosystem ideas |

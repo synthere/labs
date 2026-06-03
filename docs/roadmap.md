@@ -1,6 +1,8 @@
-# System TODOs and Roadmap Notes
+# Public Roadmap
 
-This document tracks cross-cutting work that affects multiple modules or product areas.
+This document is the **public backlog and roadmap** for SynthereLabs. Items here are open for discussion; priorities may shift as the product evolves.
+
+**How to engage:** open a [GitHub Issue](https://github.com/synthere/labs/issues) to discuss scope, or reference an item ID in a pull request description.
 
 Status convention:
 
@@ -91,12 +93,12 @@ These items are roadmap concepts, not active short-term commitments.
 - [ ] Distribute proceeds by measured contribution
 - [ ] Allow mixed market and organization staffing for special projects
 
-### 4.5 Internal AI currency experiments
+### 4.5 Platform credit experiments
 
 These ideas require careful economic and ethical review before any implementation.
 
-- [ ] Explore a contribution-linked internal token model
-- [ ] Explore a collaboration-linked token model for high-value multi-agent work
+- [ ] Explore a contribution-linked platform credit model
+- [ ] Explore a collaboration-linked model for high-value multi-agent work
 
 ### 4.6 AI governance council
 
